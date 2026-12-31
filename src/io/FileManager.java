@@ -30,10 +30,11 @@ public class FileManager {
          
          System.out.println("Invalid log line: " + line);
                     
-         
+         ErrorLogger logger = new ErrorLogger();
+
+         logger.logError("Invalid log line: " + line+ " | " + e.getMessage());
          }
-         }
-        
+         }  
      }
      return logs;
      }

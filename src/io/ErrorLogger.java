@@ -10,7 +10,7 @@ public class ErrorLogger {
         
         try {
         BufferedWriter writer = new BufferedWriter(
-          new FileWriter("error_log.txt", true));
+          new FileWriter("data/error_log", true));
             writer.write(LocalDateTime.now()
            + " - " + errorMessage);
             writer.newLine();

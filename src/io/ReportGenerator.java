@@ -7,12 +7,10 @@ import java.io.IOException;
 import java.util.List;
 
 public class ReportGenerator {
-
-    // Save security alerts in output.txt
     public void generateReport(List<String> alerts) {
 
         try (BufferedWriter writer =
-                new BufferedWriter(new FileWriter("output.txt"))) {
+                new BufferedWriter(new FileWriter("data/output"))) {
 
             writer.write("===== SECURITY REPORT =====");
             writer.newLine();
