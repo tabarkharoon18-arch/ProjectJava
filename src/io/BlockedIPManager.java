@@ -9,7 +9,7 @@ public class BlockedIPManager {
     public void saveBlockedIPs(List<String> blockedIPs) {
         try {
             BufferedWriter writer = new BufferedWriter(
-                    new FileWriter("blocked_ips.txt"));
+                    new FileWriter("data/blooked-ips"));
             if (blockedIPs == null || blockedIPs.isEmpty()) {
                 writer.write("No blocked IP addresses.");
                 writer.newLine();

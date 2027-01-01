@@ -28,7 +28,7 @@ public class Main {
 
             // Read logs from input.csv
             List<LogEntry> logs =
-                    fileManager.readLogs("input.csv");
+                    fileManager.readLogs("data/input");
 
             // Add logs to repository
             repository.addAll(logs);

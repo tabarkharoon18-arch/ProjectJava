@@ -12,7 +12,7 @@ public class ReportGenerator {
     public void generateReport(List<String> alerts) {
 
         try (BufferedWriter writer =
-                new BufferedWriter(new FileWriter("output.txt"))) {
+                new BufferedWriter(new FileWriter("data/output"))) {
 
             writer.write("===== SECURITY REPORT =====");
             writer.newLine();
