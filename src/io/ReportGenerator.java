@@ -7,8 +7,6 @@ import java.io.IOException;
 import java.util.List;
 
 public class ReportGenerator {
-
-    // Save security alerts in output.txt
     public void generateReport(List<String> alerts) {
 
         try (BufferedWriter writer =
